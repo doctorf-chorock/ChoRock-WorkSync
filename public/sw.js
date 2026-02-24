@@ -22,3 +22,8 @@ self.addEventListener('notificationclick', function (event) {
     clients.openWindow(event.notification.data.url)
   )
 })
+
+// PWA 설치를 위한 필수 fetch 이벤트 리스너 (기본 동작 수행)
+self.addEventListener('fetch', function (event) {
+  // 별도의 캐싱 전략이 없다면 통과
+})
